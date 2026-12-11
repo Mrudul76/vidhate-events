@@ -54,5 +54,19 @@ export const testimonials = [
     rating: 5,
     feedback:
       "Beautiful decoration and amazing work! Thank you for making our special day even more memorable!",
+  },
+  {
+    name: "Poornima Khiratkar",
+    event: "Naming Ceremony",
+    rating: 5,
+    feedback:
+      "As usual, you never fail to impress! Thank you for the beautiful decoration. All the little details you listened to and put forth are truly appreciated. Thank you so much!",
+  },
+  {
+    name: "Nikhil Bhadoriya",
+    event: "Sangeet",
+    rating: 5,
+    feedback:
+      "Thank you brother! The event was number one. Enjoyed it a lot. Thank you so much.",
   }
 ];
